@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa'
 import { FiArrowRight, FiDownload } from 'react-icons/fi'
-import photo from '../assets/profile.jpg'
+import photo from '../assets/Debasish_img.png'
 import { links, profile, projects } from '../data.js'
 
 
