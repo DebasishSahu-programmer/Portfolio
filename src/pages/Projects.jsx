@@ -18,8 +18,9 @@ export default function Projects() {
         {projects.map((p, i) => (
           <article
             key={p.title}
-            className={i % 2 ? 'project flip' : 'project'}
+            className={i % 2 === 1 ? 'project flip' : 'project'}
           >
+            {/* Project Illustration */}
             <Art type={p.art} />
 
             <div className="body">
@@ -29,20 +30,25 @@ export default function Projects() {
 
               <p>{p.summary}</p>
 
+              {/* Project Features */}
               <ul>
-                {p.features.map((f) => (
-                  <li key={f}>{f}</li>
+                {p.features.map((feature, index) => (
+                  <li key={`${p.title}-${index}`}>
+                    {feature}
+                  </li>
                 ))}
               </ul>
 
+              {/* Technology Stack */}
               <div className="tags">
-                {p.stack.map((s) => (
-                  <span key={s} className="tag">
-                    {s}
+                {p.stack.map((tech) => (
+                  <span key={tech} className="tag">
+                    {tech}
                   </span>
                 ))}
               </div>
 
+              {/* Project Links */}
               <div className="row">
                 {p.live && (
                   <a
@@ -51,7 +57,8 @@ export default function Projects() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <FiExternalLink /> Live demo
+                    <FiExternalLink />
+                    Live demo
                   </a>
                 )}
 
@@ -62,7 +69,8 @@ export default function Projects() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <FaGithub /> Source code
+                    <FaGithub />
+                    Source code
                   </a>
                 )}
               </div>
