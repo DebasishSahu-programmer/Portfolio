@@ -1,5 +1,33 @@
 
-import { skillGroups, learning } from '../data.js'
+import { skillGroups } from '../data.js'
+
+const aiConcepts = [
+  {
+    title: 'RAG (Retrieval-Augmented Generation)',
+    description:
+      'Understanding document chunking, embeddings, vector databases and retrieval to provide LLMs with relevant external knowledge.',
+  },
+  {
+    title: 'LangGraph Memory',
+    description:
+      'Understanding short-term and long-term memory to maintain context and preserve information across agent interactions.',
+  },
+  {
+    title: 'Human-in-the-Loop (HITL)',
+    description:
+      'Implementing human approval and intervention in agent workflows before executing important actions.',
+  },
+  {
+    title: 'MCP (Model Context Protocol)',
+    description:
+      'Understanding MCP architecture, including Hosts, Clients and Servers, and how AI applications connect with external tools and resources.',
+  },
+  {
+    title: 'AI Agents & Tool Calling',
+    description:
+      'Working with LangChain and LangGraph to build AI agents that make decisions, call tools and execute workflows.',
+  },
+]
 
 export default function Skills() {
   return (
@@ -30,24 +58,19 @@ export default function Skills() {
       ))}
 
       <div className="note learn">
-        <h3>Currently learning: RAG & MCP</h3>
+        <h3>Generative AI & Agentic AI Concepts</h3>
 
         <p>
-          I have been exploring Generative AI, LLM integration,
-          AI agents, tool calling, LangChain and LangGraph.
-          Currently, I am expanding my knowledge of RAG
-          (Retrieval-Augmented Generation) and MCP
-          (Model Context Protocol) to build more capable
-          AI-powered applications.
+          I have explored key concepts in Generative AI and Agentic AI,
+          focusing on building AI-powered applications, connecting
+          external tools and managing context in AI agent workflows.
         </p>
 
         <ul>
-          {learning.map(([t, s]) => (
-            <li key={t}>
-              <span className={`status ${s.toLowerCase()}`}>
-                {s}
-              </span>
-              {t}
+          {aiConcepts.map((concept) => (
+            <li key={concept.title}>
+              <strong>{concept.title}</strong>
+              <p>{concept.description}</p>
             </li>
           ))}
         </ul>

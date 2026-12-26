@@ -10,8 +10,9 @@ export default function Projects() {
       <h1>Projects</h1>
 
       <p className="lead">
-        Four projects showcasing my Full-Stack Development
-        and Generative AI skills.
+        Projects showcasing my Full-Stack Development,
+        Generative AI and Agentic AI skills, with a focus
+        on building practical and user-focused applications.
       </p>
 
       <div className="projects">
@@ -20,7 +21,6 @@ export default function Projects() {
             key={p.title}
             className={i % 2 === 1 ? 'project flip' : 'project'}
           >
-            {/* Project Illustration */}
             <Art type={p.art} />
 
             <div className="body">
@@ -30,7 +30,6 @@ export default function Projects() {
 
               <p>{p.summary}</p>
 
-              {/* Project Features */}
               <ul>
                 {p.features.map((feature, index) => (
                   <li key={`${p.title}-${index}`}>
@@ -39,7 +38,6 @@ export default function Projects() {
                 ))}
               </ul>
 
-              {/* Technology Stack */}
               <div className="tags">
                 {p.stack.map((tech) => (
                   <span key={tech} className="tag">
@@ -48,7 +46,6 @@ export default function Projects() {
                 ))}
               </div>
 
-              {/* Project Links */}
               <div className="row">
                 {p.live && (
                   <a

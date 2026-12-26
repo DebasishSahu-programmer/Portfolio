@@ -27,7 +27,10 @@ export default function Home() {
 
           <p className="lead">{profile.intro}</p>
 
-          <div className="role-chips" aria-label="Roles I'm open to">
+          <div
+            className="role-chips"
+            aria-label="Roles I'm open to"
+          >
             {openRoles.map((r) => (
               <span key={r} className="tag">
                 {r}
@@ -84,7 +87,7 @@ export default function Home() {
 
           <div className="chip c1">React</div>
           <div className="chip c2">LangChain</div>
-          <div className="chip c3">LangGraph</div>
+          <div className="chip c3">MCP</div>
         </div>
       </section>
 
@@ -106,7 +109,7 @@ export default function Home() {
 
         <div>
           <b>Agentic AI</b>
-          <span>LLM integration & AI agents</span>
+          <span>RAG, MCP & AI agents</span>
         </div>
       </section>
 
@@ -117,7 +120,8 @@ export default function Home() {
           <p>
             I'm ready to start as a Software Engineer or Associate
             Software Engineer. I enjoy building full-stack applications
-            and integrating Generative AI capabilities into applications.
+            and exploring Generative AI and Agentic AI technologies
+            to develop intelligent applications.
             Explore my projects or get in touch directly.
           </p>
         </div>
