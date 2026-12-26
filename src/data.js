@@ -1,4 +1,3 @@
-
 import { FaCss3Alt } from 'react-icons/fa'
 import { RiOpenaiFill } from 'react-icons/ri'
 import { VscVscode } from 'react-icons/vsc'
@@ -170,32 +169,34 @@ export const projects = [
   },
 
   {
-    title: 'AI Chatbot Using JavaScript',
-    type: 'Generative AI Application',
+    title: 'AI Chatbot with RAG & Web Search',
+    type: 'Generative AI & Agentic AI Application',
     art: 'ai',
 
     summary:
-      'A full-stack AI chatbot that integrates Large Language Models with LangChain agents and Tavily Search to generate intelligent responses and support web search.',
+      'A full-stack AI chatbot that answers questions using an LLM, searches the web and responds from uploaded PDFs with Retrieval-Augmented Generation (RAG).',
 
     features: [
-      'Integrated an LLM for AI-powered conversations',
-      'Implemented LangChain agents with Tavily Search for web search capabilities',
-      'Built REST API communication between React frontend and Express backend using Axios',
-      'Managed chat state and asynchronous API requests using Redux Toolkit and createAsyncThunk',
-      'Designed a responsive conversational interface for user prompts and AI-generated responses',
+      'Agent workflow and tool calling with LangGraph',
+      'Web search integration with Tavily',
+      'Multiple PDF uploads with document-based answers',
+      'RAG with Gemini embeddings and MongoDB Atlas Vector Search',
+      'Conversation memory with MongoDB Checkpointer',
+      'Duplicate PDF detection using SHA-256 hashing',
     ],
 
     stack: [
       'React',
-      'JavaScript (ES6+)',
-      'Tailwind CSS',
       'Redux Toolkit',
+      'Tailwind CSS',
       'Node.js',
       'Express.js',
       'LangChain',
-      'LLMs',
+      'LangGraph',
+      'RAG',
+      'Groq',
       'Tavily Search',
-      'Axios',
+      'MongoDB Atlas',
     ],
 
     live: safe('https://chatbot-client-j3nn.onrender.com/'),
